@@ -1,0 +1,16 @@
+*.sw*
+*.swo
+# Go build artifacts
+bin/
+out/
+*.o
+*.a
+*.test
+*.out
+# Compiled tool binaries live next to source (same name as dir); ignore ELF binaries
+# NOTE: source .sh/.php files that are executable are NOT ignored (they have extensions)
+# Go workspace
+go.work.sum
+.DS_Store
+.idea/
+.vscode/
